@@ -1,0 +1,14 @@
+# Node modules ( backend)
+backend/node_modules/
+backend/public/uploads/
+
+# Environment files
+frontend/config.js
+backend/.env
+
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
